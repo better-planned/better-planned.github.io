@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Better Planned helps families turn school updates, calendars, and paperwork into a shared plan with AI assistance.">
+  <meta name="theme-color" content="#f8faf5">
+  <title>Better Planned — AI-assisted family logistics</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Better Planned</a>
+      <nav aria-label="Main">
+        <a href="#screens">Screenshots</a>
+        <a href="#integrations">Integrations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">AI-assisted family logistics</p>
+        <h1 id="hero-title">One plan for the whole family.</h1>
+        <p class="hero-intro">School updates, sports schedules, and permission slips come from everywhere. Better Planned brings them together and uses AI to suggest what belongs on the calendar, what needs doing, and who it’s for.</p>
+        <a class="button" href="#screens">See the app</a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-phone">
+          <img src="assets/agenda.webp" alt="The Better Planned mobile agenda with a school closure, soccer practice, and a piano lesson" width="864" height="1590" fetchpriority="high">
+        </div>
+        <div class="hero-note hero-note-first" aria-hidden="true">
+          <span class="note-icon">✓</span><span><strong>Permission slip</strong><small>Due Friday</small></span>
+        </div>
+        <div class="hero-note hero-note-second" aria-hidden="true">
+          <span class="note-icon note-icon-peach">↗</span><span><strong>Soccer practice</strong><small>Tuesday · 5:30 PM</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="screens-section" id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">App preview</p>
+          <h2 id="screens-title">From incoming updates to a family agenda</h2>
+          <p>Snap a photo of a flyer, add a file, or record a note. Better Planned pulls out dates and action items for you to review alongside the rest of the family’s plans.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <a class="screen-image screen-add" href="assets/add-information.webp" aria-label="Open the full Add information screenshot">
+              <img src="assets/add-information.webp" alt="Add information screen with Camera, Recording, File, and Text options" width="864" height="1590" loading="lazy">
+            </a>
+            <figcaption><h3>Add information</h3><p>Capture a school flyer, upload a PDF, or leave a quick note.</p></figcaption>
+          </figure>
+          <figure>
+            <a class="screen-image screen-agenda" href="assets/agenda.webp" aria-label="Open the full Agenda screenshot">
+              <img src="assets/agenda.webp" alt="Agenda with upcoming family commitments grouped by date" width="864" height="1590" loading="lazy">
+            </a>
+            <figcaption><h3>Family agenda</h3><p>Scan upcoming commitments and see what’s happening each day.</p></figcaption>
+          </figure>
+          <figure>
+            <a class="screen-image screen-calendar" href="assets/calendar.webp" aria-label="Open the full Calendar screenshot">
+              <img src="assets/calendar.webp" alt="Monthly family calendar with dates that have events highlighted" width="864" height="1384" loading="lazy">
+            </a>
+            <figcaption><h3>Calendar</h3><p>See the month at a glance and tap a date for the details.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="integration-section" id="integrations" aria-labelledby="integrations-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Integrations</p>
+          <h2 id="integrations-title">The tools behind the family plan</h2>
+          <p>The Better Planned server brings inputs together, uses AI to suggest events and tasks, and keeps the original sources available for review.</p>
+        </div>
+
+        <div class="diagram" role="group" aria-label="Better Planned system architecture and planned connections">
+          <div class="diagram-column google-services">
+            <h3 class="diagram-label">Google services</h3>
+            <ul class="provider-list">
+              <li class="provider">
+                <span class="provider-icon gmail" aria-hidden="true">✉</span>
+                <span><strong>Gmail</strong><small>Messages &amp; attachments</small></span>
+              </li>
+              <li class="provider">
+                <span class="provider-icon gcal" aria-hidden="true">▦</span>
+                <span><strong>Google Calendar</strong><small>Events &amp; schedules</small></span>
+              </li>
+              <li class="provider planned">
+                <span class="provider-icon maps" aria-hidden="true">⌖</span>
+                <span><strong>Google Maps</strong><small>Planned routing support</small></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="diagram-column diagram-core">
+            <h3 class="diagram-label">Better Planned</h3>
+            <div class="diagram-server">
+              <span class="brand-mark" aria-hidden="true"></span>
+              <strong>Better Planned server</strong>
+              <span>AI-assisted ingestion<br>and task organization</span>
+            </div>
+            <div class="diagram-app">
+              <strong>Family app</strong>
+              <small>Agenda, calendar &amp; tasks</small>
+            </div>
+          </div>
+
+          <div class="diagram-column school-services">
+            <h3 class="diagram-label">Planned school connections</h3>
+            <ul class="provider-list">
+              <li class="provider planned">
+                <span class="provider-icon parentsquare" aria-hidden="true">P</span>
+                <span><strong>ParentSquare</strong><small>School announcements</small></span>
+              </li>
+              <li class="provider planned">
+                <span class="provider-icon aspen" aria-hidden="true">A</span>
+                <span><strong>Aspen</strong><small>Schedules &amp; student records</small></span>
+              </li>
+              <li class="provider planned">
+                <span class="provider-icon canvas" aria-hidden="true">C</span>
+                <span><strong>Canvas</strong><small>Assignments &amp; due dates</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="school-note">
+          <h3>A clearer picture of the school week</h3>
+          <p>The goal is to bring announcements, assignments, and school schedules into the same family agenda. ParentSquare, Aspen, Canvas, and other education tools are part of that roadmap, with access depending on what each school or district makes available.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Better Planned</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

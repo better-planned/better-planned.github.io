@@ -1,0 +1,6 @@
+# ElectroBoy local runtime state
+.electroboy/local/
+.electroboy/shared/runs/*/progress/
+
+# Original screenshots stay local. The site uses redacted copies in assets/.
+/Screenshot_*.jpg
